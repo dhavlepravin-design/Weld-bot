@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Door Welder</string>
+    <string name="nav_connect">Connect</string>
+    <string name="nav_setup">Setup</string>
+    <string name="nav_door">Door</string>
+    <string name="nav_run">Run</string>
+    <string name="emergency_stop">STOP</string>
+    <string name="emergency_stop_cd">Emergency stop welding machine immediately</string>
+    <string name="status_homed">Homed</string>
+    <string name="status_origin">Origin</string>
+    <string name="status_job">Job</string>
+    <string name="status_dry">Dry Run</string>
+    <string name="bt_permission_needed">Bluetooth permission required</string>
+    <string name="bt_disabled_title">Bluetooth is turned off</string>
+    <string name="bt_enable_action">Turn On Bluetooth</string>
+    <string name="scan_start">Scan for DoorWelder</string>
+    <string name="scan_stop">Stop Scan</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="connect_action">Connect</string>
+    <string name="refresh_status">Refresh Status</string>
+    <string name="action_home">HOME</string>
+    <string name="action_save_origin">SAVE ORIGIN</string>
+    <string name="action_send_job">SEND JOB TO WELDER</string>
+    <string name="action_dry_run">DRY RUN</string>
+    <string name="action_start_weld">START WELD</string>
+    <string name="action_save_design">Save Design</string>
+    <string name="action_apply_speed">Apply Speed</string>
+    <string name="action_apply_stitch">Apply Stitch</string>
+    <string name="action_save_calibration">Send Calibration</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Door Welder",
+  "description": "Industrial Bluetooth Low Energy controller for ESP32 door welding machines with scaled seam blueprints, multi-fold profiles, and saved presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
